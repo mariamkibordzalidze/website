@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>devjobs - Developer Job Board</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="header">
+    <div class="logo">devjobs</div>
+    <div class="theme-toggle">
+        <svg viewBox="0 0 24 24">
+            <img src="assets/sun.png" alt="">
+        </svg>
+        <img class="toggle-switch" src="assets/button.png" alt="">
+        <svg viewBox="0 0 24 24">
+            <img class="mode" src="assets/moon.png" alt="">
+        </svg>
+    </div>
+</div>
+
+<div class="search-container">
+    <div class="search-input">
+        <svg viewBox="0 0 24 24">
+            <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke="currentColor" stroke-width="2" fill="none"/>
+        </svg>
+        <input type="text" placeholder="Filter by title, companies, expertise...">
+    </div>
+    <div class="divider"></div>
+    <div class="search-input">
+        <svg viewBox="0 0 24 24">
+            <img src="assets/placeholder%202.png" alt="">
+        </svg>
+        <input type="text" placeholder="Filter by location...">
+    </div>
+    <div class="divider"></div>
+    <div class="checkbox-container">
+        <div class="checkbox"></div>
+        <span class="checkbox-label">Full Time Only</span>
+    </div>
+    <button class="search-btn">Search</button>
+</div>
+
+<div class="jobs-grid">
+    <div class="job-card">
+        <img class="company-logo" src="assets/scoot.png" alt="">
+        <div class="job-meta">
+            <span>5h ago</span>
+            <div class="dot"></div>
+            <span>Full Time</span>
+        </div>
+        <h2 class="job-title">Senior Software Engineer</h2>
+        <p class="company-name">Scoot</p>
+        <p class="job-location">United Kingdom</p>
+    </div>
+
+    <div class="job-card">
+        <img class="company-logo" src="assets/blogr.png" alt="">
+        <div class="job-meta">
+            <span>20h ago</span>
+            <div class="dot"></div>
+            <span>Part Time</span>
+        </div>
+        <h2 class="job-title">Haskell and PureScript Dev</h2>
+        <p class="company-name">Blogr</p>
+        <p class="job-location">United States</p>
+    </div>
+
+    <div class="job-card">
+        <img class="company-logo" src="assets/vector.png" alt="">
+        <div class="job-meta">
+            <span>1d ago</span>
+            <div class="dot"></div>
+            <span>Part Time</span>
+        </div>
+        <h2 class="job-title">Midlevel Back End Engineer</h2>
+        <p class="company-name">Vector</p>
+        <p class="job-location">Russia</p>
+    </div>
+
+    <div class="job-card">
+        <img class="company-logo" src="assets/officelite.png" alt="">
+        <div class="job-meta">
+            <span>2d ago</span>
+            <div class="dot"></div>
+            <span>Full Time</span>
+        </div>
+        <h2 class="job-title">Senior Application Engineer</h2>
+        <p class="company-name">Office Lite</p>
+        <p class="job-location">Japan</p>
+    </div>
+
+    <div class="job-card">
+        <img class="company-logo" src="assets/pod.png" alt="">
+        <div class="job-meta">
+            <span>2d ago</span>
+            <div class="dot"></div>
+            <span>Part Time</span>
+        </div>
+        <h2 class="job-title">Remote DevOps Engineer</h2>
+        <p class="company-name">Pod</p>
+        <p class="job-location">Thailand</p>
+    </div>
+
+    <div class="job-card">
+        <img class="company-logo" src="assets/creative.png" alt="">
+        <div class="job-meta">
+            <span>4d ago</span>
+            <div class="dot"></div>
+            <span>Part Time</span>
+        </div>
+        <h2 class="job-title">Desktop Support Manager</h2>
+        <p class="company-name">Creative</p>
+        <p class="job-location">Germany</p>
+    </div>
+</div>
+</body>
+</html>
